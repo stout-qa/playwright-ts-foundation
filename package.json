@@ -1,0 +1,23 @@
+{
+  "name": "playwright-ts-foundation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stout-qa/playwright-ts-foundation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/stout-qa/playwright-ts-foundation/issues"
+  },
+  "homepage": "https://github.com/stout-qa/playwright-ts-foundation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
